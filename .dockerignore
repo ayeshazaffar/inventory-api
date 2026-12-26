@@ -1,0 +1,8 @@
+node_modules
+.git
+.github
+test
+ansible
+scripts
+*.md
+Jenkinsfile
